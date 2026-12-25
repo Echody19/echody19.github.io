@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>花灵聊天 - 花园回响 EchoBloom</title>
-    <script type="module" crossorigin src="./assets/chat-CcPNNDNa.js"></script>
+    <script type="module" crossorigin src="./assets/chat-CcPNNDNa.js" onload="const b=document.querySelector('#chat-form button');b.disabled=false;b.textContent='发送'" onerror="document.querySelector('#chat-form button').textContent='加载失败，请刷新'"></script>
     <link rel="modulepreload" crossorigin href="./assets/page-audio-tNwLgQp2.js">
     <link rel="modulepreload" crossorigin href="./assets/flower-store-Dii8ybvP.js">
     <link rel="stylesheet" crossorigin href="./assets/page-audio-CuH_CH8l.css">
@@ -32,7 +32,7 @@
             </article>
           </div>
 
-          <form id="chat-form" class="chat-form">
+          <form id="chat-form" class="chat-form" onsubmit="return false">
             <p id="chat-error" class="chat-error" role="alert" hidden></p>
             <textarea
               id="chat-input"
@@ -41,7 +41,7 @@
               placeholder="例如：今天完成了一件很重要的事，也有一点遗憾。"
               required
             ></textarea>
-            <button type="submit">发送</button>
+            <button type="submit" disabled>加载中…</button>
           </form>
         </section>
       </section>
