@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>花灵聊天 - 花园回响 EchoBloom</title>
+    <script type="module" crossorigin src="./assets/chat-CcPNNDNa.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/page-audio-tNwLgQp2.js">
+    <link rel="modulepreload" crossorigin href="./assets/flower-store-Dii8ybvP.js">
+    <link rel="stylesheet" crossorigin href="./assets/page-audio-CuH_CH8l.css">
+  </head>
+  <body>
+    <main class="bloom-workspace chat-workspace">
+      <section class="chat-page glass-panel" aria-labelledby="chat-title">
+        <header class="chat-intro">
+          <div class="chat-intro-topline">
+            <a class="soft-back-link" href="index.html">返回首页</a>
+            <span>花灵在线</span>
+          </div>
+          <h1 id="chat-title">花灵聊天</h1>
+          <p class="chat-intro-copy">
+            <span>本地体验 · 按心情关键词生成花朵</span>
+            <span><a href="https://echobloom-three.vercel.app/chat.html" target="_blank" rel="noopener" style="color:inherit">打开原站 AI 对话 ↗</a></span>
+          </p>
+        </header>
+
+        <section class="chat-panel" aria-label="对话区域">
+          <div id="chat-messages" class="chat-messages">
+            <article class="chat-message" data-sender="spirit">
+              <h2>花灵</h2>
+              <p>告诉我你今天的故事，我来把它变成花。</p>
+            </article>
+          </div>
+
+          <form id="chat-form" class="chat-form">
+            <p id="chat-error" class="chat-error" role="alert" hidden></p>
+            <textarea
+              id="chat-input"
+              name="message"
+              rows="4"
+              placeholder="例如：今天完成了一件很重要的事，也有一点遗憾。"
+              required
+            ></textarea>
+            <button type="submit">发送</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+  </body>
+</html>
